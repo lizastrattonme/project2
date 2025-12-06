@@ -1,0 +1,123 @@
+*{box-sizing:border-box;}
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+@font-face {
+    font-family: "Chunk Five";
+    src: url(../fonts/ChunkFive-Regular.otf);
+}
+
+body{
+    font-family:arial, sans-serif;
+    background: #FCEABB;
+    background: linear-gradient(to bottom, #FCEABB 0%, #FCCD4D 50%, #F8B500 100%);
+}
+
+#mainNav{
+    background-color: #333;
+}
+
+#mainNav a{
+    color: white;
+    text-decoration: none;
+}
+
+#mainNav li{
+    display: inline-block;
+    padding: 1em;
+}
+
+#mainNav li:hover{
+    background-color: orange;
+}
+
+#mainNav li.dropdown{
+    position: relative;
+}
+
+#mainNav .dropdown-content {
+    display: none;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+#mainNav .dropdown-content a{
+    display: block;
+    padding: 1em;
+    color: black;
+}
+
+#mainNav li.dropdown:hover .dropdown-content{
+    display: block;
+    position: absolute;
+    top: 50px;
+    left: 0px;
+    min-width: 100%;
+    overflow: auto;
+    background-color:white;
+}
+
+#mainNav .dropdown-content a:hover{
+    color: #ccc;
+}
+
+header{
+    text-align:center;
+}
+
+h1, h2, h3{
+    font-family: "Chunk Five"; serif;
+}
+
+#content{
+    background-color: rgba(255, 255, 255, 30%);
+    width: 80%;
+    padding: 20px;
+    margin: 50px auto;
+}
+
+#subNav a{
+    font-family: 'Luckiest Guy', cursive;
+    text-decoration: none;
+    color: #fff;
+}
+
+#subNav ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+#subNav li{
+    background-color: #FCCD4D;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+#subNav li:hover{
+    background-color: #FCEABB;
+}
+
+#subNav{
+    float:left;
+    width: 25%;
+    padding-right: 25px;
+}
+
+#main{
+    float: left;
+    width: 75%;
+    height: 400px;
+    overflow: auto;
+    padding-right: 50px;
+}
+
+footer{
+    background-color: #333;
+    color:white;
+    text-align:center;
+    padding:10px 0;
+    clear: both;
+}
